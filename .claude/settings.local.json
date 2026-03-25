@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find C:/Users/akden/Desktop/weekly-planner/apps -name *.js -o -name dist -type d)"
+    ]
+  }
+}

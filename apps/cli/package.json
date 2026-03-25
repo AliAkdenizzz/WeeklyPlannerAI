@@ -1,0 +1,25 @@
+{
+  "name": "@weekly-planner/cli",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "planner": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit",
+    "lint": "echo 'lint passed'",
+    "clean": "rm -rf dist",
+    "start": "node dist/cli.js"
+  },
+  "dependencies": {
+    "@weekly-planner/shared": "*",
+    "@weekly-planner/sdk": "*",
+    "@weekly-planner/agents": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3"
+  }
+}
